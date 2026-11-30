@@ -1,25 +1,47 @@
 {
   "schemaVersion": 2,
-  "template": "project-workspace-v8.2.0",
-  "templateVersion": "8.2.0",
-  "lastEntry": "8.2.0",
-  "releaseDigest": "0741b29c9ccdd6fb13a70143a4ea61cc66f54e22fb32b952cf3e1e885a9cb5d8",
-  "sourceRevision": "217dd662934f48000e51ae8cc113e615dcfca442",
-  "sourceDigest": "693fa06e72c9ed7400589d72a39c3c9e5caf9f281cf77bbb9324f3ee04584775",
+  "template": "project-workspace-v8.3.0",
+  "templateVersion": "8.3.0",
+  "lastEntry": "8.3.0",
+  "releaseDigest": "3a8221e081a79cea7631dcce1b05ca65b9fde04e26bd9a0362de3de64a353e8c",
+  "sourceRevision": "a3c57d5a4052a749bf07ce03887b502a4669926e",
+  "sourceDigest": "f90be515163947e1336c1b2deaf8c16117fb69961c73a7367575ac50901b0323",
   "upstreamWasDirty": false,
-  "deployedAt": "2026-11-24T13:26:12.6940260+09:00",
+  "deployedAt": "2026-11-30T21:29:15.2208960+09:00",
   "executionRequirement": "unit-eligible",
-  "executionPath": "home-controller",
-  "reportId": "new-project-20261124-132612-39fbbe88",
-  "migrations": [],
+  "executionPath": "push",
+  "reportId": "harness-20261130-212914-d66356cb",
+  "migrations": [
+    {
+      "fromVersion": "8.2.0",
+      "toVersion": "8.2.1",
+      "script": "",
+      "effect": "no-op",
+      "result": "applied"
+    },
+    {
+      "fromVersion": "8.2.1",
+      "toVersion": "8.2.2",
+      "script": "",
+      "effect": "no-op",
+      "result": "applied"
+    },
+    {
+      "fromVersion": "8.2.2",
+      "toVersion": "8.3.0",
+      "script": "",
+      "effect": "no-op",
+      "result": "applied"
+    }
+  ],
   "workRoot": "work",
   "managedFiles": {
-    "agent-workflow/BASELINE.md": "b5f51a93ac7956fc6f0f383befb821ee2a41ad41be35df7fe3aaf67fc840b675",
+    "agent-workflow/BASELINE.md": "da16894545451a09cdcaf13b3b896244a9e86c12ef6a18ff210bad1e2725deab",
     "agent-workflow/hooks/.gitattributes": "c92b79a0a4f1da973fa4bf4b5f276daf46c6d3dd4c010f5f375159a1bce87b13",
     "agent-workflow/hooks/credential_guard.py": "111f9699b23256882077a6fb07f4b4bcdc5930e2c3e1ca617e82798e10ffcb1d",
     "agent-workflow/hooks/pre-commit": "7e5fabfa989adb8df01e7c65396c86bc1bc95d7f06672f944cad1521f5a52b47",
     "agent-workflow/hooks/pre-merge-commit": "d97252e33decb37662c4992e73a954753bea87c3c6754343530e996f926fd9ec",
-    "AGENTS.md": "dbf46ad9873c2915d2e14bd3f19c67ae14254272b09295d05e78271545a9db02",
+    "AGENTS.md": "c976a85dc38f7bc66dbc115ab64e13f911dc1ba095884f4b05822c49f9f0045a",
     "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
     "_in/README.md": "2bd38c8e2bd29a8ee27f8aaa86aa42ba62e6e77fcfde664daee3839a58844956"
   }
