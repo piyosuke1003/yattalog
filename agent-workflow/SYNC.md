@@ -1,0 +1,17 @@
+# Agent workflow synchronization
+
+The machine ledger `.managed-files.json` is the sole authority for applied technical state. Keep only Unit-owned adoption decisions, intentional local exceptions, and human-facing reflection history here.
+
+## Local exceptions
+
+- None recorded.
+
+## Rule
+
+The Home Controller may execute a human-approved Unit-specific Plan, but this Unit owns managed-file conflict and migration choices.
+
+## Reflection history
+
+- None recorded.
+
+- 2026-11-24T13:26:12.6977150+09:00 | release `8.2.0` | path `home-controller` | report `new-project-20261124-132612-39fbbe88` | local exception: `false`

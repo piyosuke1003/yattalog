@@ -1,0 +1,17 @@
+#!/bin/sh
+# Credential guard for this Unit, distributed by the home harness. The check is credential_guard.py
+# beside this file; this only finds Python 3 to run it, and stops the commit when there is none.
+# Do not edit it here: a local edit stops the next release at a conflict.
+#
+# Git never lets a clone arm its own hooks. At the home root, `python system/restore.py` sets
+# core.hooksPath for every Unit that ships one; until it runs, this file is present and inert.
+set +x
+guard="$(dirname "$0")/credential_guard.py"
+for python in python3 python py; do
+    if command -v "$python" >/dev/null 2>&1 \
+        && "$python" -I -c 'import sys; sys.exit(0 if sys.version_info >= (3, 8) else 1)' >/dev/null 2>&1; then
+        exec "$python" -I "$guard"
+    fi
+done
+echo "pre-commit: the credential guard needs Python 3.8 or later and found none. Commit stopped." >&2
+exit 1

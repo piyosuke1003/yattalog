@@ -1,0 +1,4 @@
+#!/bin/sh
+# A merge that commits without conflicts runs this hook instead of pre-commit; check it the same way.
+set +x
+exec sh "$(dirname "$0")/pre-commit"

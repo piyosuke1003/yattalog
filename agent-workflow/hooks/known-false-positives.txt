@@ -1,0 +1,6 @@
+# Known false positives for agent-workflow/hooks/pre-commit. This file belongs to this Unit.
+# The guard reads the staged copy, so stage this file together with the commit it excuses.
+# One entry per line: the path of a file to exempt from the guard, or the exact text it matched.
+# A private-key header can be excused only by path. Put a comment line above each entry saying why
+# it is safe. Never list a real value. A path that holds a line break, or that starts with "#",
+# cannot be listed.

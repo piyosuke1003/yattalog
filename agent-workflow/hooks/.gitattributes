@@ -1,0 +1,2 @@
+# The credential guard keeps LF line endings in every checkout: a shell script with CRLF does not run.
+* text eol=lf
