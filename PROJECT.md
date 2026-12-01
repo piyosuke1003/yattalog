@@ -2,17 +2,17 @@
 name: "やったこと"
 path: "projects/home/yattalog"
 kind: "project"
-status: "untriaged"
+status: "maintenance"
 importance: "unset"
 urgency: "unset"
-updated: "2026-11-24"
+updated: "2026-12-01"
 ---
 
 # やったこと
 
 ## Purpose
 
-Not classified yet. Replace this sentence when the purpose is known.
+Record completed activities as timed entries on the dedicated Google Calendar.
 
 ## Scope
 

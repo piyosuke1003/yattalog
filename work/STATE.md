@@ -1,18 +1,15 @@
 # State
 
-Updated: 2026-11-24
+Updated: 2026-12-01
 
 ## Current position
 
-- Phase: untriaged
-- Summary: Current work and history have not yet been classified. Initial management scaffold
-  installed; no product files were changed.
+- The app is in use for recording completed activities in Google Calendar.
+- The web app and signed Android build are distributed. The Windows entry flow opens the web app to confirm records.
 
 ## Next actions
 
-1. Inspect existing material without rewriting it.
-2. Record the actual purpose and boundaries in `PROJECT.md`.
-3. Replace this list with the smallest concrete next actions.
+- Maintain the current entry and calendar recording flow as needed.
 
 ## Blockers / waiting
 

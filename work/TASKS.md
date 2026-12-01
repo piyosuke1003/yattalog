@@ -1,6 +1,7 @@
 # Tasks
 
 ## Active
+- [ ] やったこと を保守にする <!-- task:id=tsk_01M8R673XTGKJCBDCMTQWHC5YE task_kind=payload ordered=start ordered_in=system note="利用中の Unit として PROJECT.md の状態と更新日を保守に変更し、作業記録とリモートへの反映を確認する。" -->
 
 ## Queue
 
