@@ -2,8 +2,6 @@
 
 ## Active
 
-## Queue
-
 ## Waiting
 
 Use `- [ ] [workflow] ...` for friction in the shared agent workflow. Product work stays as an ordinary task.
