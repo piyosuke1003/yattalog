@@ -8,7 +8,9 @@
   actions (at most three, one line each; the detail lives in the Task), and blockers / waiting. It is
   rewritten when one of those changes, and history is left to Git; an existing
   `work/history/YYYY-MM.md` stays as it is.
-- `work/TASKS.md`: actionable work in `Active`, `Queue`, and `Waiting`; completed rows stay under
+- `work/TASKS.md`: work decided on, in `Active`, `Waiting` and `Dormant` (set aside, the row saying
+  when or on what it resumes); what is not decided yet is a line in `work/PROSPECT.md`, not a Task.
+  A row states `priority` only when it is not `normal`. Completed rows stay under
   `Done`, where the next session sees them. Only when `Done` grows long, move its rows unchanged in bulk to
   `work/history/TASKS-YYYY-Qn.md`, where the home still collects them under the same ids; from the
   home root, `python system/interfaces/bin/Archive-CompletedTasks.py --owner <this unit's path> --apply`
