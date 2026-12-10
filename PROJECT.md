@@ -1,6 +1,6 @@
 ---
 name: "やったこと"
-path: "projects/home/yattalog"
+path: "projects/apps/yattalog"
 kind: "project"
 status: "maintenance"
 importance: "unset"
