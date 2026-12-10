@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "template": "project-workspace-v8.4.0",
-  "templateVersion": "8.4.0",
-  "lastEntry": "8.4.0",
-  "releaseDigest": "b875a84f8dbb84ced23e9a406667963c171526c5cc0463c4fb508a22779f9612",
-  "sourceRevision": "5fc23b44dc300d6f97c73386cbe18a9a7a9a6dde",
-  "sourceDigest": "eea158d8a8eda87f462758afaea763400450678d58c0c120fe9596d9827bb65d",
+  "template": "project-workspace-v8.4.1",
+  "templateVersion": "8.4.1",
+  "lastEntry": "8.4.1",
+  "releaseDigest": "50490e99afe8157f10351e8e68b7bd29c7c422a120235f8e29eedb192e446b4a",
+  "sourceRevision": "3a2f21113b01564f725dddd3495852a91e3957fd",
+  "sourceDigest": "62aabc2af637c62061eddf6c48125f3030c4d366cd41103f056b8ffce1bbb6ad",
   "upstreamWasDirty": false,
-  "deployedAt": "2026-12-09T22:14:55.3243120+09:00",
+  "deployedAt": "2026-12-10T16:45:28.4581950+09:00",
   "executionRequirement": "unit-eligible",
   "executionPath": "push",
-  "reportId": "harness-20261209-221454-cdde0bee",
+  "reportId": "harness-20261210-164528-75f52d87",
   "migrations": [
     {
-      "fromVersion": "8.3.0",
-      "toVersion": "8.4.0",
+      "fromVersion": "8.4.0",
+      "toVersion": "8.4.1",
       "script": "",
       "effect": "no-op",
       "result": "applied"
@@ -27,7 +27,7 @@
     "agent-workflow/hooks/credential_guard.py": "111f9699b23256882077a6fb07f4b4bcdc5930e2c3e1ca617e82798e10ffcb1d",
     "agent-workflow/hooks/pre-commit": "7e5fabfa989adb8df01e7c65396c86bc1bc95d7f06672f944cad1521f5a52b47",
     "agent-workflow/hooks/pre-merge-commit": "d97252e33decb37662c4992e73a954753bea87c3c6754343530e996f926fd9ec",
-    "AGENTS.md": "5f713686b2960fc0b291bad80f4643fe22620f9f2b6e8d5ef9e7d797bb63c310",
+    "AGENTS.md": "6af34ecbce63c2ced9e8f610a7cae7c42ffc33f74755ab105f7f5fe3fc6ee120",
     "CLAUDE.md": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
     "_in/README.md": "2bd38c8e2bd29a8ee27f8aaa86aa42ba62e6e77fcfde664daee3839a58844956"
   }
